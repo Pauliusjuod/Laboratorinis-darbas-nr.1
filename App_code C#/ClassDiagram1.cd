@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Lab3.LinkedList&lt;type&gt;" BaseTypeListCollapsed="true">
+    <Position X="16.25" Y="1.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Nested Types" Collapsed="false" />
+    </Compartments>
+    <NestedTypes>
+      <Class Name="Lab3.LinkedList&lt;type&gt;.Node&lt;type&gt;" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>App_code C#\LinkedList\LinkedList.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AARAAAAAgAAAABAAAAAQEAQEAAEAAQAEAAAAAAAQAgA=</HashCode>
+      <FileName>App_code C#\LinkedList\LinkedList.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Lab3.Rectangle" BaseTypeListCollapsed="true">
+    <Position X="12.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>DAAAAGAAAAAAEAQEgACAAgQAAAAAAAgAAAAAAQAAAAI=</HashCode>
+      <FileName>App_code C#\Rectangle1\Rectangle.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Lab3.SelectedRectangle" BaseTypeListCollapsed="true">
+    <Position X="14.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAIAAAAAAAEAQEgAAAAAQARAAAAAgAAAAAAAAAZAg=</HashCode>
+      <FileName>App_code C#\SelectedRectangles\SelectedRectangle.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Lab3.Triangle" BaseTypeListCollapsed="true">
+    <Position X="18.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAMAAAAEAQEgACDAgQAAIABAIgAAAAAAQAABAA=</HashCode>
+      <FileName>App_code C#\Triangle1\Triangle.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Lab3.Forma1">
+    <Position X="8.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAEAAIAAAAAAAAwDkAIABwcA4EAAAAAAYABAA=</HashCode>
+      <FileName>App_code C#\Utility\Forma1.1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab3.InOutUtils">
+    <Position X="11" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAIAABAAAAAAAABABAAAAAAAgAAAAEAAAAAAA=</HashCode>
+      <FileName>App_code C#\Utility\InOutUtils.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab3.TaskUtils">
+    <Position X="20.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQAAAAAAAAAAAEAAAAAAIAAAAAAAAEAAAASA=</HashCode>
+      <FileName>App_code C#\Utility\TaskUtils.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.Object" Collapsed="true">
+    <Position X="18.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Interface Name="Lab3.IFormating">
+    <Position X="10.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAAAAEAAAAAAAAAAAAAAAAAgAAAAAAAAAAAA=</HashCode>
+      <FileName>App_code C#\IFormating.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
